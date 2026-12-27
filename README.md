@@ -4,9 +4,8 @@
 An end-to-end SQL data analysis project exploring Amazon Brazil's e-commerce operations using **MySQL Workbench**. The analysis answers **14 structured business questions** across order, seller, product, payment, and review tables to uncover revenue drivers, delivery bottlenecks, payment preferences, and customer satisfaction trends.
 
 ## Repository Contents
-* **[SQL Analysis Script](sql)** — All 14 business queries written in clean, readable SQL with comments
-* **[Executive Presentation (PDF Preview)](presentation)** — Query breakdowns, key findings, and strategic business recommendations
-* **[Raw Dataset](dataset/)** — Relational e-commerce tables used to build the database schema
+* **[SQL Analysis Solved Queries](sql)** — All 14 business queries written in clean, readable SQL with comments
+* **[Executive Presentation (PDF Preview)](presentation)** — Query breakdowns, key findings, and strategic business recommendation
 
 ## Dataset Overview
 The relational database connects five core e-commerce tables:
